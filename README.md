@@ -21,10 +21,12 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000)
 
-## Built With
 
-Next.js · TypeScript · Tailwind CSS · Zustand · Framer Motion
+## Demo
+
 
 ---
 
 Made by a member of the NCAI Iraq team.
+
+
